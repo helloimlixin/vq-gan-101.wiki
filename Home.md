@@ -11,7 +11,7 @@ Welcome to the vq-gan-101 wiki!
 
 **Normalization** is collapsing inputs to be between 0 and 1 while **Standardization** is trying to make mean 0 and variance 1.
 
-![Normalization and standardization](normalization-and-standardization.png)
+![Normalization and Standardization](https://github.com/helloimlixin/vq-gan-101/blob/main/wiki/normalization-and-standardization.png)
 
 ## Why Normalization?
   
