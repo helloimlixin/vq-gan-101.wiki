@@ -12,7 +12,7 @@ Welcome to the vq-gan-101 wiki!
 
 **Normalization** is collapsing inputs to be between 0 and 1 while **Standardization** is trying to make mean 0 and variance 1.
 
-![Normalization and Standardization](normalization-and-standardization.png)
+![Normalization and Standardization](imgs/normalization-and-standardization.png)
 
 ## Why Normalization?
   
@@ -61,7 +61,7 @@ $$
 
 Traditional neural networks suffer issues like vanishing or exploding gradients and exhibit worse performance when the network goes deeper. The residual blocks enable the network to perform better with more depth by utilizing skip connections, as shown in the diagram below,
 
-![residual-block](https://github.com/helloimlixin/vq-gan-101/blob/main/wiki/residual-block.png)
+![residual-block](imgs/residual-block.png)
 
 ### Why Do Residual Networks Work?
 
