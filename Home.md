@@ -21,7 +21,7 @@ We need normalization in neural networks as some times features are of different
 
 Instead of **only** normalizing the inputs, we normalize all the outputs from all the layers in the network, as shown in the diagram below,
 
-![batch-normalization](batch-normalization.png)
+![batch-normalization](https://github.com/helloimlixin/vq-gan-101/blob/main/wiki/batch-normalization.png)
 
 The following diagram shows a toy example of doing batch normalization on a set of input values,
 
@@ -31,9 +31,9 @@ A few key points of Batch Normalization,
 
 - Epochs will take longer due to the additional computations introduced for batch normalization but the convergence will be faster.
 - Achieves the same accuracy faster.
-- Can lead to better perfomance.
+- Can lead to better performance.
 - No need to have a standardization layer.
-- Reduces the need to other regularization.
+- Reduces the need for other regularization.
 
 ## The Swish Activation Function
 
@@ -60,7 +60,7 @@ $$
 
 Traditional neural networks suffer issues like vanishing or exploding gradients and exhibit worse performance when the network goes deeper. The residual blocks enable the network to perform better with more depth by utilizing skip connections, as shown in the diagram below,
 
-![residual-block](residual-block.png)
+![residual-block](https://github.com/helloimlixin/vq-gan-101/blob/main/wiki/residual-block.pnghttps://github.com/helloimlixin/vq-gan-101/blob/main/wiki/residual-block.png)
 
 ### Why Do Residual Networks Work?
 
