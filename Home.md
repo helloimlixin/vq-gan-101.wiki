@@ -67,7 +67,7 @@ Traditional neural networks suffer issues like vanishing or exploding gradients 
 As shown in the diagram below, the diagram below shows that the skip connection helps guarantee the network can at least preserve the performance
 of its shallower counterpart by easily learning the identity function as the network goes deeper.
 
-![why-resnet-works](why-resnet-works.png)
+![why-resnet-works](https://github.com/helloimlixin/vq-gan-101/blob/main/wiki/why-resnet-works.png)
 
 Another thing to note that the above diagram assumes that $\mathbf{z}^{(l+2)}$ and $\mathbf{a}^{(l)}$ are of the same dimension for the addition to work, hence we usually apply the **same** convolution operation to make the dimensions match. However, when the dimensions don't match, we usually apply a projection matrix $\mathbf{W}_s$. Say we have $\mathbf{a}^{(l+2)} \in \mathbb{R}^{256}$ and $\mathbf{a}^{(l)} \in \mathbb{R}^{128}$, then we modify the operations as,
 
