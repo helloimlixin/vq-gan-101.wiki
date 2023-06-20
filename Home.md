@@ -78,4 +78,4 @@ $$
     &= \mathrm{ReLU}(\mathbf{W}^{(l+2)}\mathbf{a}^{(l+1)} + \mathbf{b}^{(l+1)}+\mathbf{W}_s\mathbf{a}^{(l)}),
 \end{aligned}
 $$
-where $\mathbf{W}_s \in \mathbb{R}^{256\times128}$
+where $\mathbf{W}_s \in \mathbb{R}^{256\times128}$.
