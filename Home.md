@@ -17,7 +17,7 @@ Welcome to the vq-gan-101 wiki!
   
 We need normalization in neural networks as some times features are of different very different ranges of values. Take the simple neural net in the following figure for instance, say we have to features, one is number of phones that were ever owned by a customer and the other is the number of money they have withdrawn from the ATM today, it can be seen that both features have very different ranges of values, which creates a computational challenge for the network to learn the weight values to minimize the lost function, it will lead to very different weight values for different featues, and thus cause instability and vanishing/exploding gradients. Hence we choose to *normalize* the inputs to make the training more stable, however, similar problems might still happen again when the network becomes deeper, and that leads batch normalization [1] to our rescue.
 
-![Why normalization](why-normalization.png)
+![Why Normalization?](https://github.com/helloimlixin/vq-gan-101/blob/main/wiki/why-normalization.png)
 
 Instead of **only** normalizing the inputs, we normalize all the outputs from all the layers in the network, as shown in the diagram below,
 
@@ -25,7 +25,7 @@ Instead of **only** normalizing the inputs, we normalize all the outputs from al
 
 The following diagram shows a toy example of doing batch normalization on a set of input values,
 
-![Toy example of batch normalization](toy-example-batchnorm.png)
+![Toy Example of Batch Normalization](https://github.com/helloimlixin/vq-gan-101/blob/main/wiki/toy-example-batchnorm.png)
 
 A few key points of Batch Normalization,
 
